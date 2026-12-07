@@ -1,6 +1,6 @@
 services:
   short-drama-provider:
-    image: ghcr.io/rz467fzs7d/short-drama-provider:latest
+    image: ghcr.io/rz467fzs7d/short-drama-provider-docker:latest
     network_mode: bridge
     restart: unless-stopped
     ports:
